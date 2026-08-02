@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(136, 121, 111);
+}
+
+.class1{
+  display: flex;
+  align-items: center;  
+}
+
+.class1 img{
+width: 20px;
+height: auto;  
+}
